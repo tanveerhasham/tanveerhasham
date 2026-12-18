@@ -27,11 +27,11 @@ I'm building a strong foundation in defensive cybersecurity with a focus on Secu
 
 ## 📚 My Repositories
 
-### 1. [Cybersecurity Learning Journey](https://github.com/tanveerhasham7-code/learning-journey)
+### 1. [Cybersecurity Learning Journey](https://github.com/tanveerhasham/learning-journey)
 
 Structured learning notebooks from fundamentals to advanced topics, including networking, Linux, Windows security, Python, SOC operations, SIEM, threat detection, incident response, Sentinel, Splunk, Active Directory, and Wireshark.
 
-### 2. [Cybersecurity Projects](https://github.com/tanveerhasham7-code/cybersecurity-projects)
+### 2. [Cybersecurity Projects](https://github.com/tanveerhasham/cybersecurity-projects)
 
 A collection of defensive security projects and guided lab blueprints covering log analysis, Wazuh, threat hunting, detection engineering, purple teaming, cloud monitoring, digital forensics, Active Directory, Windows monitoring, Sentinel, and Splunk.
 
