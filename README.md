@@ -49,7 +49,7 @@ My goal is to become job-ready for a Junior SOC Analyst role by strengthening my
 
 ## 🤝 Connect
 
-- **GitHub:** [@tanveerhasham7-code](https://github.com/tanveerhasham)
+- **GitHub:** [@tanveerhasham](https://github.com/tanveerhasham)
 
 ---
 
